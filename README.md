@@ -101,3 +101,7 @@ Reported financial figures are distinguished from calculated metrics and analyti
 This repository is intended for educational and research purposes only. It does not constitute investment advice, a recommendation to buy or sell securities, or a formal valuation of SpiceJet Limited.
 
 The FY2025–26 financial results carried a Disclaimer of Opinion from the statutory auditor.
+
+Author: Adarsh Kumar
+Project: Independent Equity Research
+Period Covered: FY2023–24 to FY2025–26
